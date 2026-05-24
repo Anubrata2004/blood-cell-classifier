@@ -7,7 +7,7 @@ A CNN-powered medical imaging tool that classifies 8 types of blood cells from m
 - **Dataset:** BloodMNIST (MedMNIST v2) — 17,092 images, 8 classes
 - **Architecture:** Custom CNN + Data Augmentation
 
-## 🔬 Classes
+##  Classes
 | Class | Accuracy |
 |---|---|
 | Platelet | 99.8% |
