@@ -1,0 +1,6 @@
+*.keras
+__pycache__/
+*.pyc
+.env
+*.zip
+*.csv
